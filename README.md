@@ -7,6 +7,7 @@ Ich automatisiere gern Dinge, die man nicht jeden Tag von Hand machen will: vom 
 - 🏠 **Smart Home:** Automationen, Dashboards und Skripte für Home Assistant
 - 🔊 **Audio:** Sonos-Steuerung und Szenen für Musik im ganzen Haus
 - 🎮 **Gaming:** Makros, Addon-Konfigurationen und Tastenbelegungen für WoW
+- ☁️ **Infrastruktur als Code:** Cluster mit Kubernetes und Cloud-Ressourcen mit Terraform, reproduzierbar statt von Hand geklickt
 - 🤖 **KI-Tools:** Experimente mit Claude und Automatisierung im Alltag
 
 ## 🛠️ Werkzeuge
